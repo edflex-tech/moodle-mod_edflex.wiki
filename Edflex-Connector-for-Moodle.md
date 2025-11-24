@@ -1,5 +1,3 @@
-# Edflex Connector for Moodle
-
 The Edflex Connector integrates Edflex’s curated learning platform directly into Moodle, enabling teachers and administrators to add high-quality learning resources as native course activities.
 
 This connector offers:
@@ -11,6 +9,6 @@ This connector offers:
 
 Whether you're a Moodle admin, a course creator, or a developer integrating learning technologies, this plugin extends Moodle with a powerful, ready-to-use learning content engine.
 
-## 📚 Main Documentation Sections
+# 📚 Main Documentation Sections
 
 * [Installation](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Installation)
