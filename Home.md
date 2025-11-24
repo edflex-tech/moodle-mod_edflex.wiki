@@ -14,3 +14,8 @@ Whether you're a Moodle admin, a course creator, or a developer integrating lear
 # 📚 Main Documentation Sections
 
 * [Installation](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Installation)
+* [Configuration](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Configuration)
+* [Using the plugin](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Using-the-Plugin)
+* [Features & capabilities](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Features-&-Capabilities)
+* [Troubleshooting](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Troubleshooting)
+* [FAQ](https://github.com/edflex-tech/moodle-mod_edflex/wiki/FAQ)
