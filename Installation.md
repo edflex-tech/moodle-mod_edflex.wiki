@@ -1,15 +1,13 @@
-# Installation
-
 Follow these steps to install the Edflex Connector on your Moodle platform.
 
-## ✔️ Prerequisites
+# ✔️ Prerequisites
 
 * Moodle >4.0 (required)
 * Admin access to the Moodle instance
 * An active Edflex subscription
 * API keys or configuration parameters provided by Edflex
 
-## 📦 Installation via ZIP file (recommended)
+# 📦 Installation via ZIP file (recommended)
 
 1. Log in as a Moodle administrator
 2. Navigate to: **Site administration → Plugins → Install plugins**
@@ -17,7 +15,7 @@ Follow these steps to install the Edflex Connector on your Moodle platform.
 4. Follow the on-screen validation and complete installation
 5. Moodle will guide you through database upgrade steps
 
-## 🛠 Installation via manual file placement
+# 🛠 Installation via manual file placement
 
 1. Unzip the plugin
 2. Copy the folder to: `{moodle/dirroot}/mod/edflex`
@@ -30,7 +28,7 @@ Or use CLI:
 php admin/cli/upgrade.php
 ```
 
-## 🔒 Post-installation checklist
+# 🔒 Post-installation checklist
 
 * API credentials configured?
 * Connection to Edflex tested?
