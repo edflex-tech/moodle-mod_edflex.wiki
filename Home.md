@@ -13,4 +13,4 @@ Whether you're a Moodle admin, a course creator, or a developer integrating lear
 
 ## 📚 Main Documentation Sections
 
-* [Installation](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Home/Installation)
+* [Installation](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Installation)
