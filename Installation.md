@@ -34,4 +34,4 @@ php admin/cli/upgrade.php
 * Connection to Edflex tested?
 * Activities visible in the Moodle activity chooser?
 
-Proceed to Configuration.
+Proceed to [Configuration](https://github.com/edflex-tech/moodle-mod_edflex/wiki/Configuration).
